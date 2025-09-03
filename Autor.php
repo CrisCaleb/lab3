@@ -8,6 +8,7 @@ class Autor {
         $this->nombre = $nombre;
         $this->nacionalidad = $nacionalidad;
     }
+    
     public function getNombre(): string {
         return $this->nombre;
     }
